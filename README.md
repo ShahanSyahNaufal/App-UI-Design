@@ -14,8 +14,8 @@ Aplikasi ini telah dioptimalkan dengan standar Material Design 3, mencakup:
 ## Bukti Visual
 (Silakan tambahkan screenshot/GIF di sini setelah menjalankan aplikasi)
 - Light Mode vs Dark Mode.
-- <img alt="img.png" src="/home/yi-sun-sin/AppUIDesign/11.png"/>
-<img alt="img.png" src="/home/yi-sun-sin/AppUIDesign/12.png"/>
+- <img alt="img.png" src="11.png"/>
+<img alt="img.png" src="12.png"/>
 - Tampilan Bahasa Indonesia.
 - Komponen Material Design.
 <img alt="img.png" src="11.png"/>

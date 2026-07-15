@@ -18,7 +18,7 @@ Aplikasi ini telah dioptimalkan dengan standar Material Design 3, mencakup:
 <img alt="img.png" src="/home/yi-sun-sin/AppUIDesign/12.png"/>
 - Tampilan Bahasa Indonesia.
 - Komponen Material Design.
-<img alt="img.png" src="/home/yi-sun-sin/AppUIDesign/11.png"/>
+<img alt="img.png" src="11.png"/>
 
 ## Penjelasan Prioritas Styling
 Urutan tingkat prioritas (precedence) eksekusi desain pada Android adalah: **View Attributes > Style > Theme**. Atribut yang didefinisikan langsung pada komponen (View Attributes) akan selalu menimpa pengaturan yang datang dari Style atau Theme. Jika tidak ada atribut yang didefinisikan langsung, maka sistem akan mencari pengaturan di Style yang diterapkan pada komponen tersebut. Jika Style juga tidak mendefinisikannya, maka sistem akan menggunakan nilai default yang disediakan oleh Theme aplikasi secara global.

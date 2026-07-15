@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">App UI Design</string>
+    <string name="greeting_title">Welcome to App UI Design!</string>
+    <string name="name_label">Enter your name</string>
+    <string name="greet_button">Greet Me</string>
+    <string name="card_title">Material Design 3</string>
+    <string name="card_content">This app demonstrates Material Design 3 components, localization, and theming in Jetpack Compose.</string>
+    <string name="fab_description">Add action</string>
+    <string name="hello_name">Hello %1$s!</string>
+</resources>

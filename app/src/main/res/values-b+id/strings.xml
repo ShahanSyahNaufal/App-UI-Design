@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Desain UI Aplikasi</string>
+    <string name="greeting_title">Selamat Datang di Desain UI Aplikasi!</string>
+    <string name="name_label">Masukkan nama Anda</string>
+    <string name="greet_button">Sapa Saya</string>
+    <string name="card_title">Material Design 3</string>
+    <string name="card_content">Aplikasi ini mendemonstrasikan komponen Material Design 3, lokalisasi, dan tema dalam Jetpack Compose.</string>
+    <string name="fab_description">Tambah aksi</string>
+    <string name="hello_name">Halo %1$s!</string>
+</resources>

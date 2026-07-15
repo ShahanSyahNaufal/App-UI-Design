@@ -1,8 +1,8 @@
 # Tugas 13: Android UI Design
 
 ## Identitas
-- **Nama**: [Nama Lengkap]
-- **NIM**: [NIM]
+- **Nama**: muhammad shahan syah naufal abdullah
+- **NIM**: 452024611028
 
 ## Implementasi Material Design
 Aplikasi ini telah dioptimalkan dengan standar Material Design 3, mencakup:
